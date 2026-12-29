@@ -1,0 +1,13 @@
+# Restricted research material belongs outside the working tree
+private/
+data/raw/
+interviews/
+consent/
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+~$*
+.DS_Store
+Thumbs.db
