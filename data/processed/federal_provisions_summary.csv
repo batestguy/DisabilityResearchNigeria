@@ -1,0 +1,84 @@
+provision_id,source_id,legal_status,section_number,heading,page_ref,char_len
+S01:Art.2,S01,binding_treaty,Art. 2,Definitions,PDF p. 5-6,1625
+S01:Art.5,S01,binding_treaty,Art. 5,Equality and non-discrimination,PDF p. 8,800
+S01:Art.9,S01,binding_treaty,Art. 9,Accessibility,PDF p. 10-11,2365
+S01:Art.24,S01,binding_treaty,Art. 24,Education,PDF p. 17-19,3498
+S01:Art.24(2)(a),S01,binding_treaty,Art. 24(2)(a),Non-exclusion from general education,PDF p. 18,266
+S01:Art.24(2)(b),S01,binding_treaty,Art. 24(2)(b),"Inclusive, quality and free primary and secondary access",PDF p. 18,185
+S01:Art.24(2)(c),S01,binding_treaty,Art. 24(2)(c),Reasonable accommodation,PDF p. 18,76
+S01:Art.24(2)(d),S01,binding_treaty,Art. 24(2)(d),Support within the general education system,PDF p. 18,139
+S01:Art.24(2)(e),S01,binding_treaty,Art. 24(2)(e),Effective individualized support measures,PDF p. 18,168
+S03:s.1,S03,federal_statute,s. 1,Prohibition of discrimination and penalty,HTML copy (Gazette pp. A101/A104/A105/A114/A116/A120/A121 visually checked),698
+S03:s.2,S03,federal_statute,s. 2,Awareness programmes,HTML copy (Gazette pp. A101/A104/A105/A114/A116/A120/A121 visually checked),258
+S03:s.3,S03,federal_statute,s. 3,Right of access to public premises,HTML copy (Gazette pp. A101/A104/A105/A114/A116/A120/A121 visually checked),118
+S03:s.4,S03,federal_statute,s. 4,Accessibility aids in public building,HTML copy (Gazette pp. A101/A104/A105/A114/A116/A120/A121 visually checked),214
+S03:s.5,S03,federal_statute,s. 5,Accessibility to roads side-walks and special facilities,HTML copy (Gazette pp. A101/A104/A105/A114/A116/A120/A121 visually checked),248
+S03:s.6,S03,federal_statute,s. 6,First Schedule. Transitory period,HTML copy (Gazette pp. A101/A104/A105/A114/A116/A120/A121 visually checked),358
+S03:s.7,S03,federal_statute,s. 7,Building plan,HTML copy (Gazette pp. A101/A104/A105/A114/A116/A120/A121 visually checked),635
+S03:s.8,S03,federal_statute,s. 8,Complaint of inaccessibility,HTML copy (Gazette pp. A101/A104/A105/A114/A116/A120/A121 visually checked),972
+S03:s.9,S03,federal_statute,s. 9,Goods services and facilities,HTML copy (Gazette pp. A101/A104/A105/A114/A116/A120/A121 visually checked),512
+S03:s.10,S03,federal_statute,s. 10,Accessibility vehicles,HTML copy (Gazette pp. A101/A104/A105/A114/A116/A120/A121 visually checked),388
+S03:s.11,S03,federal_statute,s. 11,Provision of facilities to persons with disabilities,HTML copy (Gazette pp. A101/A104/A105/A114/A116/A120/A121 visually checked),789
+S03:s.12,S03,federal_statute,s. 12,Reserved spaces,HTML copy (Gazette pp. A101/A104/A105/A114/A116/A120/A121 visually checked),920
+S03:s.13,S03,federal_statute,s. 13,Seaports and railways,HTML copy (Gazette pp. A101/A104/A105/A114/A116/A120/A121 visually checked),312
+S03:s.14,S03,federal_statute,s. 14,Assistive service and airline,HTML copy (Gazette pp. A101/A104/A105/A114/A116/A120/A121 visually checked),680
+S03:s.15,S03,federal_statute,s. 15,Special safety briefing of person with disabilities,HTML copy (Gazette pp. A101/A104/A105/A114/A116/A120/A121 visually checked),126
+S03:s.16,S03,federal_statute,s. 16,Prohibition of use of persons with disabilities in soliciting for aims and penalty,HTML copy (Gazette pp. A101/A104/A105/A114/A116/A120/A121 visually checked),418
+S03:s.17,S03,federal_statute,s. 17,Right to free education,HTML copy (Gazette pp. A101/A104/A105/A114/A116/A120/A121 visually checked),273
+S03:s.18,S03,federal_statute,s. 18,Inclusiveness of education,HTML copy (Gazette pp. A101/A104/A105/A114/A116/A120/A121 visually checked),540
+S03:s.19,S03,federal_statute,s. 19,Subsidised education for special education personnel,HTML copy (Gazette pp. A101/A104/A105/A114/A116/A120/A121 visually checked),72
+S03:s.20,S03,federal_statute,s. 20,Appropriate mode of education for persons with disabilities,HTML copy (Gazette pp. A101/A104/A105/A114/A116/A120/A121 visually checked),313
+S03:s.21,S03,federal_statute,s. 21,Free healthcare,HTML copy (Gazette pp. A101/A104/A105/A114/A116/A120/A121 visually checked),276
+S03:s.22,S03,federal_statute,s. 22,Certificate of Disability,HTML copy (Gazette pp. A101/A104/A105/A114/A116/A120/A121 visually checked),728
+S03:s.23,S03,federal_statute,s. 23,Unlawful procurement of certificate of disability,HTML copy (Gazette pp. A101/A104/A105/A114/A116/A120/A121 visually checked),187
+S03:s.24,S03,federal_statute,s. 24,Provision of special communication at hospitals,HTML copy (Gazette pp. A101/A104/A105/A114/A116/A120/A121 visually checked),139
+S03:s.25,S03,federal_statute,s. 25,Situation of risk and humanitarian emergencies,HTML copy (Gazette pp. A101/A104/A105/A114/A116/A120/A121 visually checked),252
+S03:s.26,S03,federal_statute,s. 26,Service at queues,HTML copy (Gazette pp. A101/A104/A105/A114/A116/A120/A121 visually checked),295
+S03:s.27,S03,federal_statute,s. 27,Accommodation,HTML copy (Gazette pp. A101/A104/A105/A114/A116/A120/A121 visually checked),298
+S03:s.28,S03,federal_statute,s. 28,Equal right to work,HTML copy (Gazette pp. A101/A104/A105/A114/A116/A120/A121 visually checked),749
+S03:s.29,S03,federal_statute,s. 29,Opportunity for employment,HTML copy (Gazette pp. A101/A104/A105/A114/A116/A120/A121 visually checked),152
+S03:s.30,S03,federal_statute,s. 30,Participation in politics,HTML copy (Gazette pp. A101/A104/A105/A114/A116/A120/A121 visually checked),460
+S03:s.31,S03,federal_statute,s. 31,Establishment of National Commission for persons with disabilities,HTML copy (Gazette pp. A101/A104/A105/A114/A116/A120/A121 visually checked),468
+S03:s.32,S03,federal_statute,s. 32,Establishment and membership of the Governing Council,HTML copy (Gazette pp. A101/A104/A105/A114/A116/A120/A121 visually checked),781
+S03:s.33,S03,federal_statute,s. 33,Proceedings of the Council Second Schedule,HTML copy (Gazette pp. A101/A104/A105/A114/A116/A120/A121 visually checked),189
+S03:s.34,S03,federal_statute,s. 34,Tenure of Office,HTML copy (Gazette pp. A101/A104/A105/A114/A116/A120/A121 visually checked),268
+S03:s.35,S03,federal_statute,s. 35,Cessation of office,HTML copy (Gazette pp. A101/A104/A105/A114/A116/A120/A121 visually checked),858
+S03:s.36,S03,federal_statute,s. 36,Allowances of members,HTML copy (Gazette pp. A101/A104/A105/A114/A116/A120/A121 visually checked),90
+S03:s.37,S03,federal_statute,s. 37,Power of the Council,HTML copy (Gazette pp. A101/A104/A105/A114/A116/A120/A121 visually checked),533
+S03:s.38,S03,federal_statute,s. 38,Functions of the Commission,HTML copy (Gazette pp. A101/A104/A105/A114/A116/A120/A121 visually checked),2395
+S03:s.39,S03,federal_statute,s. 39,Powers of the Commission,HTML copy (Gazette pp. A101/A104/A105/A114/A116/A120/A121 visually checked),937
+S03:s.40,S03,federal_statute,s. 40,Appointment and duties of the Executive Secretary of the Commission,HTML copy (Gazette pp. A101/A104/A105/A114/A116/A120/A121 visually checked),356
+S03:s.41,S03,federal_statute,s. 41,Staff of the commission and their remuneration,HTML copy (Gazette pp. A101/A104/A105/A114/A116/A120/A121 visually checked),212
+S03:s.42,S03,federal_statute,s. 42,Appointment and secondment from public service,HTML copy (Gazette pp. A101/A104/A105/A114/A116/A120/A121 visually checked),577
+S03:s.43,S03,federal_statute,s. 43,Structure of the Commission,HTML copy (Gazette pp. A101/A104/A105/A114/A116/A120/A121 visually checked),172
+S03:s.44,S03,federal_statute,s. 44,"Pension and gratuity, Act No. 4. 2014",HTML copy (Gazette pp. A101/A104/A105/A114/A116/A120/A121 visually checked),138
+S03:s.45,S03,federal_statute,s. 45,Funds of the Commission,HTML copy (Gazette pp. A101/A104/A105/A114/A116/A120/A121 visually checked),738
+S03:s.46,S03,federal_statute,s. 46,Power to accept gifts,HTML copy (Gazette pp. A101/A104/A105/A114/A116/A120/A121 visually checked),395
+S03:s.47,S03,federal_statute,s. 47,Power to borrow,HTML copy (Gazette pp. A101/A104/A105/A114/A116/A120/A121 visually checked),119
+S03:s.48,S03,federal_statute,s. 48,Annual estimate and expenditure,HTML copy (Gazette pp. A101/A104/A105/A114/A116/A120/A121 visually checked),365
+S03:s.49,S03,federal_statute,s. 49,Audit,HTML copy (Gazette pp. A101/A104/A105/A114/A116/A120/A121 visually checked),843
+S03:s.50,S03,federal_statute,s. 50,Annual report,HTML copy (Gazette pp. A101/A104/A105/A114/A116/A120/A121 visually checked),279
+S03:s.51,S03,federal_statute,s. 51,Power to acquire land,HTML copy (Gazette pp. A101/A104/A105/A114/A116/A120/A121 visually checked),110
+S03:s.52,S03,federal_statute,s. 52,Service of documents,HTML copy (Gazette pp. A101/A104/A105/A114/A116/A120/A121 visually checked),330
+S03:s.53,S03,federal_statute,s. 53,Payment of judgment debt,HTML copy (Gazette pp. A101/A104/A105/A114/A116/A120/A121 visually checked),131
+S03:s.54,S03,federal_statute,s. 54,Indemnity of officers,HTML copy (Gazette pp. A101/A104/A105/A114/A116/A120/A121 visually checked),389
+S03:s.55,S03,federal_statute,s. 55,Waivers of proof of special damages,HTML copy (Gazette pp. A101/A104/A105/A114/A116/A120/A121 visually checked),418
+S03:s.56,S03,federal_statute,s. 56,Regulations,HTML copy (Gazette pp. A101/A104/A105/A114/A116/A120/A121 visually checked),117
+S03:s.57,S03,federal_statute,s. 57,Interpretation,HTML copy (Gazette pp. A101/A104/A105/A114/A116/A120/A121 visually checked),5409
+S03:s.58,S03,federal_statute,s. 58,Citation,HTML copy (Gazette pp. A101/A104/A105/A114/A116/A120/A121 visually checked),102
+S04:r.1,S04,subsidiary_regulation,Reg. 1,Objectives,PDF p. 9,993
+S04:r.2,S04,subsidiary_regulation,Reg. 2,Application,PDF p. 9,438
+S04:r.155,S04,subsidiary_regulation,Reg. 155,Schools and Education Centres,PDF p. 63,96
+S04:r.168,S04,subsidiary_regulation,Reg. 168,Administrative penalty,PDF p. 67,685
+S04:r.169,S04,subsidiary_regulation,Reg. 169,Powers to seal off building,PDF p. 67,486
+S04:r.170,S04,subsidiary_regulation,Reg. 170,Issuance of guidelines,PDF p. 67,137
+S04:r.171,S04,subsidiary_regulation,Reg. 171,Interpretation,PDF p. 67-68,2004
+S04:r.172,S04,subsidiary_regulation,Reg. 172,Citation,PDF p. 68,68
+S05:s.6(6)(c),S05,constitution,s. 6(6)(c),Judicial powers — non-justiciability of Chapter II,PDF p. 30,351
+S05:s.12,S05,constitution,s. 12,Implementation of treaties,PDF p. 36,692
+S05:s.18,S05,constitution,s. 18,Educational objectives (Chapter II),PDF p. 41,492
+S05:s.42,S05,constitution,s. 42,Right to freedom from discrimination,PDF p. 56-57,1533
+S05:s.46,S05,constitution,s. 46,Special jurisdiction of High Court and legal aid,PDF p. 59-60,1735
+S06:s.10,S06,federal_statute,s. 10,Right to freedom from discrimination,PDF p. 18,375
+S06:s.15,S06,federal_statute,s. 15,"Right to free, compulsory and universal basic education (incl. s. 15(7))",PDF p. 19-20,1781
+S06:s.16,S06,federal_statute,s. 16,Right of a child in need of special protection measure,PDF p. 20,923

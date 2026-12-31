@@ -1,0 +1,750 @@
+{
+  "corpus_size": 74,
+  "sources_included": [
+    "S03",
+    "S04",
+    "S05",
+    "S06"
+  ],
+  "lsa_components": 32,
+  "gold_status": "preliminary_single_reader",
+  "queries": [
+    {
+      "id": "Q1",
+      "label": "Art. 24(2)(a)-(b): non-exclusion & free access",
+      "query": "free inclusive primary secondary education without discrimination or segregation",
+      "gold": [
+        "S03:s.1",
+        "S03:s.17",
+        "S03:s.18",
+        "S05:s.18",
+        "S06:s.15"
+      ],
+      "traps": [],
+      "bm25": {
+        "top5": [
+          {
+            "position": 1,
+            "rank": 1,
+            "tied": false,
+            "provision_id": "S03:s.17",
+            "score": 22.008392
+          },
+          {
+            "position": 2,
+            "rank": 2,
+            "tied": false,
+            "provision_id": "S03:s.18",
+            "score": 15.136511
+          },
+          {
+            "position": 3,
+            "rank": 3,
+            "tied": false,
+            "provision_id": "S05:s.18",
+            "score": 13.883708
+          },
+          {
+            "position": 4,
+            "rank": 4,
+            "tied": false,
+            "provision_id": "S06:s.15",
+            "score": 11.220507
+          },
+          {
+            "position": 5,
+            "rank": 5,
+            "tied": false,
+            "provision_id": "S03:s.21",
+            "score": 9.76195
+          }
+        ],
+        "metrics": {
+          "gold_count": 5,
+          "hits_at_5": 4,
+          "recall_at_5": 0.8,
+          "precision_at_5": 0.8,
+          "trap_hits_at_5": []
+        }
+      },
+      "tfidf_lsa": {
+        "top5": [
+          {
+            "position": 1,
+            "rank": 1,
+            "tied": false,
+            "provision_id": "S03:s.17",
+            "score": 0.925765
+          },
+          {
+            "position": 2,
+            "rank": 2,
+            "tied": false,
+            "provision_id": "S05:s.18",
+            "score": 0.888858
+          },
+          {
+            "position": 3,
+            "rank": 3,
+            "tied": false,
+            "provision_id": "S03:s.21",
+            "score": 0.784448
+          },
+          {
+            "position": 4,
+            "rank": 4,
+            "tied": false,
+            "provision_id": "S06:s.15",
+            "score": 0.669385
+          },
+          {
+            "position": 5,
+            "rank": 5,
+            "tied": false,
+            "provision_id": "S03:s.18",
+            "score": 0.650512
+          }
+        ],
+        "metrics": {
+          "gold_count": 5,
+          "hits_at_5": 4,
+          "recall_at_5": 0.8,
+          "precision_at_5": 0.8,
+          "trap_hits_at_5": []
+        }
+      }
+    },
+    {
+      "id": "Q2",
+      "label": "Art. 24(2)(c): reasonable accommodation (general)",
+      "query": "reasonable accommodation modification adjustment individual student requirements",
+      "gold": [],
+      "traps": [
+        "S03:s.57",
+        "S03:s.27"
+      ],
+      "bm25": {
+        "top5": [
+          {
+            "position": 1,
+            "rank": 1,
+            "tied": false,
+            "provision_id": "S03:s.27",
+            "score": 5.720441
+          },
+          {
+            "position": 2,
+            "rank": 2,
+            "tied": false,
+            "provision_id": "S03:s.57",
+            "score": 4.096134
+          },
+          {
+            "position": 3,
+            "rank": 3,
+            "tied": false,
+            "provision_id": "S03:s.14",
+            "score": 2.955897
+          },
+          {
+            "position": 4,
+            "rank": 4,
+            "tied": false,
+            "provision_id": "S03:s.20",
+            "score": 2.826089
+          },
+          {
+            "position": 5,
+            "rank": 5,
+            "tied": false,
+            "provision_id": "S03:s.49",
+            "score": 2.77315
+          }
+        ],
+        "metrics": {
+          "gold_count": 0,
+          "hits_at_5": 0,
+          "recall_at_5": "undefined",
+          "precision_at_5": 0.0,
+          "trap_hits_at_5": [
+            "S03:s.27",
+            "S03:s.57"
+          ]
+        }
+      },
+      "tfidf_lsa": {
+        "top5": [
+          {
+            "position": 1,
+            "rank": 1,
+            "tied": false,
+            "provision_id": "S03:s.27",
+            "score": 0.934706
+          },
+          {
+            "position": 2,
+            "rank": 2,
+            "tied": false,
+            "provision_id": "S03:s.30",
+            "score": 0.513349
+          },
+          {
+            "position": 3,
+            "rank": 3,
+            "tied": false,
+            "provision_id": "S03:s.6",
+            "score": 0.502284
+          },
+          {
+            "position": 4,
+            "rank": 4,
+            "tied": false,
+            "provision_id": "S05:s.6(6)(c)",
+            "score": 0.47165
+          },
+          {
+            "position": 5,
+            "rank": 5,
+            "tied": false,
+            "provision_id": "S03:s.10",
+            "score": 0.439318
+          }
+        ],
+        "metrics": {
+          "gold_count": 0,
+          "hits_at_5": 0,
+          "recall_at_5": "undefined",
+          "precision_at_5": 0.0,
+          "trap_hits_at_5": [
+            "S03:s.27"
+          ]
+        }
+      }
+    },
+    {
+      "id": "Q3",
+      "label": "Art. 24(2)(c): hypothetical extra exam time",
+      "query": "extra examination time quiet room assessment adjustment disability student",
+      "gold": [],
+      "traps": [
+        "S03:s.57",
+        "S03:s.27"
+      ],
+      "bm25": {
+        "top5": [
+          {
+            "position": 1,
+            "rank": 1,
+            "tied": false,
+            "provision_id": "S04:r.170",
+            "score": 5.346211
+          },
+          {
+            "position": 2,
+            "rank": 2,
+            "tied": false,
+            "provision_id": "S03:s.32",
+            "score": 3.554586
+          },
+          {
+            "position": 3,
+            "rank": 3,
+            "tied": false,
+            "provision_id": "S03:s.22",
+            "score": 2.761706
+          },
+          {
+            "position": 4,
+            "rank": 4,
+            "tied": false,
+            "provision_id": "S03:s.49",
+            "score": 2.545745
+          },
+          {
+            "position": 5,
+            "rank": 5,
+            "tied": false,
+            "provision_id": "S03:s.57",
+            "score": 2.405347
+          }
+        ],
+        "metrics": {
+          "gold_count": 0,
+          "hits_at_5": 0,
+          "recall_at_5": "undefined",
+          "precision_at_5": 0.0,
+          "trap_hits_at_5": [
+            "S03:s.57"
+          ]
+        }
+      },
+      "tfidf_lsa": {
+        "top5": [
+          {
+            "position": 1,
+            "rank": 1,
+            "tied": false,
+            "provision_id": "S04:r.170",
+            "score": 0.842152
+          },
+          {
+            "position": 2,
+            "rank": 2,
+            "tied": false,
+            "provision_id": "S03:s.22",
+            "score": 0.534623
+          },
+          {
+            "position": 3,
+            "rank": 3,
+            "tied": false,
+            "provision_id": "S03:s.21",
+            "score": 0.341919
+          },
+          {
+            "position": 4,
+            "rank": 4,
+            "tied": false,
+            "provision_id": "S03:s.23",
+            "score": 0.325369
+          },
+          {
+            "position": 5,
+            "rank": 5,
+            "tied": false,
+            "provision_id": "S04:r.171",
+            "score": 0.322052
+          }
+        ],
+        "metrics": {
+          "gold_count": 0,
+          "hits_at_5": 0,
+          "recall_at_5": "undefined",
+          "precision_at_5": 0.0,
+          "trap_hits_at_5": []
+        }
+      }
+    },
+    {
+      "id": "Q4",
+      "label": "Art. 24(2)(d): support in general education",
+      "query": "trained teacher special facilities inclusive public school curriculum braille sign language",
+      "gold": [
+        "S03:s.18",
+        "S03:s.19",
+        "S04:r.155"
+      ],
+      "traps": [],
+      "bm25": {
+        "top5": [
+          {
+            "position": 1,
+            "rank": 1,
+            "tied": false,
+            "provision_id": "S03:s.18",
+            "score": 27.401401
+          },
+          {
+            "position": 2,
+            "rank": 2,
+            "tied": false,
+            "provision_id": "S03:s.5",
+            "score": 7.82786
+          },
+          {
+            "position": 3,
+            "rank": 3,
+            "tied": false,
+            "provision_id": "S03:s.57",
+            "score": 5.465859
+          },
+          {
+            "position": 4,
+            "rank": 4,
+            "tied": false,
+            "provision_id": "S03:s.24",
+            "score": 5.413036
+          },
+          {
+            "position": 5,
+            "rank": 5,
+            "tied": false,
+            "provision_id": "S03:s.38",
+            "score": 5.237653
+          }
+        ],
+        "metrics": {
+          "gold_count": 3,
+          "hits_at_5": 1,
+          "recall_at_5": 0.3333,
+          "precision_at_5": 0.2,
+          "trap_hits_at_5": []
+        }
+      },
+      "tfidf_lsa": {
+        "top5": [
+          {
+            "position": 1,
+            "rank": 1,
+            "tied": false,
+            "provision_id": "S03:s.18",
+            "score": 0.689432
+          },
+          {
+            "position": 2,
+            "rank": 2,
+            "tied": false,
+            "provision_id": "S03:s.5",
+            "score": 0.688468
+          },
+          {
+            "position": 3,
+            "rank": 3,
+            "tied": false,
+            "provision_id": "S03:s.38",
+            "score": 0.61306
+          },
+          {
+            "position": 4,
+            "rank": 4,
+            "tied": false,
+            "provision_id": "S03:s.24",
+            "score": 0.569411
+          },
+          {
+            "position": 5,
+            "rank": 5,
+            "tied": false,
+            "provision_id": "S03:s.20",
+            "score": 0.562419
+          }
+        ],
+        "metrics": {
+          "gold_count": 3,
+          "hits_at_5": 1,
+          "recall_at_5": 0.3333,
+          "precision_at_5": 0.2,
+          "trap_hits_at_5": []
+        }
+      }
+    },
+    {
+      "id": "Q5",
+      "label": "Art. 24(2)(e): individualized support measures",
+      "query": "individualized education plan personalized assistive device support measure student",
+      "gold": [
+        "S03:s.17",
+        "S03:s.20",
+        "S03:s.38",
+        "S06:s.16"
+      ],
+      "traps": [],
+      "bm25": {
+        "top5": [
+          {
+            "position": 1,
+            "rank": 1,
+            "tied": false,
+            "provision_id": "S03:s.7",
+            "score": 7.622011
+          },
+          {
+            "position": 2,
+            "rank": 2,
+            "tied": false,
+            "provision_id": "S03:s.17",
+            "score": 7.12275
+          },
+          {
+            "position": 3,
+            "rank": 3,
+            "tied": false,
+            "provision_id": "S06:s.16",
+            "score": 6.961016
+          },
+          {
+            "position": 4,
+            "rank": 4,
+            "tied": false,
+            "provision_id": "S03:s.38",
+            "score": 4.672215
+          },
+          {
+            "position": 5,
+            "rank": 5,
+            "tied": false,
+            "provision_id": "S03:s.57",
+            "score": 4.167104
+          }
+        ],
+        "metrics": {
+          "gold_count": 4,
+          "hits_at_5": 3,
+          "recall_at_5": 0.75,
+          "precision_at_5": 0.6,
+          "trap_hits_at_5": []
+        }
+      },
+      "tfidf_lsa": {
+        "top5": [
+          {
+            "position": 1,
+            "rank": 1,
+            "tied": false,
+            "provision_id": "S06:s.15",
+            "score": 0.696853
+          },
+          {
+            "position": 2,
+            "rank": 2,
+            "tied": false,
+            "provision_id": "S03:s.19",
+            "score": 0.65276
+          },
+          {
+            "position": 3,
+            "rank": 3,
+            "tied": false,
+            "provision_id": "S03:s.17",
+            "score": 0.591765
+          },
+          {
+            "position": 4,
+            "rank": 4,
+            "tied": false,
+            "provision_id": "S03:s.7",
+            "score": 0.555315
+          },
+          {
+            "position": 5,
+            "rank": 5,
+            "tied": false,
+            "provision_id": "S03:s.18",
+            "score": 0.549746
+          }
+        ],
+        "metrics": {
+          "gold_count": 4,
+          "hits_at_5": 1,
+          "recall_at_5": 0.25,
+          "precision_at_5": 0.2,
+          "trap_hits_at_5": []
+        }
+      }
+    },
+    {
+      "id": "Q6",
+      "label": "Art. 9: physical school accessibility & ramp",
+      "query": "wheelchair ramp accessible toilet physical barrier school building",
+      "gold": [
+        "S03:s.3",
+        "S03:s.4",
+        "S03:s.6",
+        "S03:s.8",
+        "S04:r.155",
+        "S04:r.168",
+        "S04:r.169"
+      ],
+      "traps": [],
+      "bm25": {
+        "top5": [
+          {
+            "position": 1,
+            "rank": 1,
+            "tied": false,
+            "provision_id": "S03:s.4",
+            "score": 6.711589
+          },
+          {
+            "position": 2,
+            "rank": 2,
+            "tied": false,
+            "provision_id": "S03:s.8",
+            "score": 6.425642
+          },
+          {
+            "position": 3,
+            "rank": 3,
+            "tied": false,
+            "provision_id": "S04:r.1",
+            "score": 6.0111
+          },
+          {
+            "position": 4,
+            "rank": 4,
+            "tied": false,
+            "provision_id": "S03:s.18",
+            "score": 5.115459
+          },
+          {
+            "position": 5,
+            "rank": 5,
+            "tied": false,
+            "provision_id": "S03:s.7",
+            "score": 4.632275
+          }
+        ],
+        "metrics": {
+          "gold_count": 7,
+          "hits_at_5": 2,
+          "recall_at_5": 0.2857,
+          "precision_at_5": 0.4,
+          "trap_hits_at_5": []
+        }
+      },
+      "tfidf_lsa": {
+        "top5": [
+          {
+            "position": 1,
+            "rank": 1,
+            "tied": false,
+            "provision_id": "S03:s.4",
+            "score": 0.732767
+          },
+          {
+            "position": 2,
+            "rank": 2,
+            "tied": false,
+            "provision_id": "S03:s.7",
+            "score": 0.655377
+          },
+          {
+            "position": 3,
+            "rank": 3,
+            "tied": false,
+            "provision_id": "S04:r.1",
+            "score": 0.570534
+          },
+          {
+            "position": 4,
+            "rank": 4,
+            "tied": false,
+            "provision_id": "S03:s.11",
+            "score": 0.525644
+          },
+          {
+            "position": 5,
+            "rank": 5,
+            "tied": false,
+            "provision_id": "S03:s.8",
+            "score": 0.509667
+          }
+        ],
+        "metrics": {
+          "gold_count": 7,
+          "hits_at_5": 2,
+          "recall_at_5": 0.2857,
+          "precision_at_5": 0.4,
+          "trap_hits_at_5": []
+        }
+      }
+    },
+    {
+      "id": "Q7",
+      "label": "Lexical trap: accommodation for students",
+      "query": "accommodation for students in schools",
+      "gold": [],
+      "traps": [
+        "S03:s.27",
+        "S03:s.57"
+      ],
+      "bm25": {
+        "top5": [
+          {
+            "position": 1,
+            "rank": 1,
+            "tied": false,
+            "provision_id": "S03:s.27",
+            "score": 13.988654
+          },
+          {
+            "position": 2,
+            "rank": 2,
+            "tied": false,
+            "provision_id": "S04:r.155",
+            "score": 5.005502
+          },
+          {
+            "position": 3,
+            "rank": 3,
+            "tied": false,
+            "provision_id": "S03:s.18",
+            "score": 2.79638
+          },
+          {
+            "position": 4,
+            "rank": 4,
+            "tied": false,
+            "provision_id": "S03:s.57",
+            "score": 2.648773
+          },
+          {
+            "position": 5,
+            "rank": 5,
+            "tied": false,
+            "provision_id": "S04:r.171",
+            "score": 1.231565
+          }
+        ],
+        "metrics": {
+          "gold_count": 0,
+          "hits_at_5": 0,
+          "recall_at_5": "undefined",
+          "precision_at_5": 0.0,
+          "trap_hits_at_5": [
+            "S03:s.27",
+            "S03:s.57"
+          ]
+        }
+      },
+      "tfidf_lsa": {
+        "top5": [
+          {
+            "position": 1,
+            "rank": 1,
+            "tied": false,
+            "provision_id": "S03:s.27",
+            "score": 0.768572
+          },
+          {
+            "position": 2,
+            "rank": 2,
+            "tied": false,
+            "provision_id": "S04:r.155",
+            "score": 0.674391
+          },
+          {
+            "position": 3,
+            "rank": 3,
+            "tied": false,
+            "provision_id": "S03:s.6",
+            "score": 0.320223
+          },
+          {
+            "position": 4,
+            "rank": 4,
+            "tied": false,
+            "provision_id": "S03:s.10",
+            "score": 0.315856
+          },
+          {
+            "position": 5,
+            "rank": 5,
+            "tied": false,
+            "provision_id": "S04:r.2",
+            "score": 0.253453
+          }
+        ],
+        "metrics": {
+          "gold_count": 0,
+          "hits_at_5": 0,
+          "recall_at_5": "undefined",
+          "precision_at_5": 0.0,
+          "trap_hits_at_5": [
+            "S03:s.27"
+          ]
+        }
+      }
+    }
+  ]
+}
