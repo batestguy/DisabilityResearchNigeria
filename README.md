@@ -16,9 +16,9 @@ This project examines how Nigeria translates the UN Convention on the Rights of 
 | [Research brief](research_brief.md) | A worked comparison of treaty duties and Nigerian provisions |
 | [Paper plan](Paper/README.md) | A federal legal audit and test of computer-assisted search |
 | [Measurement note](Paper/measurement_note.md) | Verbatim reconstruction of Waisath et al. (2022/2024) and approximation rules |
-| [Source register](Paper/source_register.md) | Eleven logged sources (`S01`–`S11`), verbatim extracts, keyword counts and unavailable items |
+| [Source register](Paper/source_register.md) | Eighteen logged sources (`S01`–`S18`), verbatim extracts, keyword counts and unavailable items |
 | [Pilot comparison](Paper/pilot_comparison.md) | Single-reader comparison of the combined indicator vs. separate Article 24(2) duties and 3-request test |
-| [Retrieval baseline](Paper/retrieval_baseline.md) | Phase 5 BM25 vs. TF-IDF/LSA results across `Q1`–`Q7` on the 74-provision domestic corpus |
+| [Retrieval baseline](Paper/retrieval_baseline.md) | Phase 5 BM25 vs. TF-IDF/LSA results across `Q1`–`Q7` on the 80-provision domestic corpus |
 | [Draft methods section](Paper/methods_draft.md) | Draft Methods section (v0.1) for the journal article covering corpus, coding, and retrieval design |
 | [Draft coding guide](Paper/codebook.md) | How to record evidence and resolve disputed judgments |
 | [PhD plan](Phd/README.md) | Three linked studies of state rules and school decisions |

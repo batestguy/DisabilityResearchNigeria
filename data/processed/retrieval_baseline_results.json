@@ -1,10 +1,11 @@
 {
-  "corpus_size": 74,
+  "corpus_size": 80,
   "sources_included": [
     "S03",
     "S04",
     "S05",
-    "S06"
+    "S06",
+    "S12"
   ],
   "lsa_components": 32,
   "gold_status": "preliminary_single_reader",
@@ -18,7 +19,10 @@
         "S03:s.17",
         "S03:s.18",
         "S05:s.18",
-        "S06:s.15"
+        "S06:s.15",
+        "S12:s.2",
+        "S12:s.3",
+        "S12:s.15"
       ],
       "traps": [],
       "bm25": {
@@ -28,42 +32,42 @@
             "rank": 1,
             "tied": false,
             "provision_id": "S03:s.17",
-            "score": 22.008392
+            "score": 20.856226
           },
           {
             "position": 2,
             "rank": 2,
             "tied": false,
             "provision_id": "S03:s.18",
-            "score": 15.136511
+            "score": 13.496599
           },
           {
             "position": 3,
             "rank": 3,
             "tied": false,
-            "provision_id": "S05:s.18",
-            "score": 13.883708
+            "provision_id": "S12:s.2",
+            "score": 12.41729
           },
           {
             "position": 4,
             "rank": 4,
             "tied": false,
-            "provision_id": "S06:s.15",
-            "score": 11.220507
+            "provision_id": "S12:s.3",
+            "score": 12.040152
           },
           {
             "position": 5,
             "rank": 5,
             "tied": false,
-            "provision_id": "S03:s.21",
-            "score": 9.76195
+            "provision_id": "S05:s.18",
+            "score": 11.993531
           }
         ],
         "metrics": {
-          "gold_count": 5,
-          "hits_at_5": 4,
-          "recall_at_5": 0.8,
-          "precision_at_5": 0.8,
+          "gold_count": 8,
+          "hits_at_5": 5,
+          "recall_at_5": 0.625,
+          "precision_at_5": 1.0,
           "trap_hits_at_5": []
         }
       },
@@ -74,41 +78,41 @@
             "rank": 1,
             "tied": false,
             "provision_id": "S03:s.17",
-            "score": 0.925765
+            "score": 0.9008
           },
           {
             "position": 2,
             "rank": 2,
             "tied": false,
             "provision_id": "S05:s.18",
-            "score": 0.888858
+            "score": 0.889359
           },
           {
             "position": 3,
             "rank": 3,
             "tied": false,
-            "provision_id": "S03:s.21",
-            "score": 0.784448
+            "provision_id": "S12:s.15",
+            "score": 0.740079
           },
           {
             "position": 4,
             "rank": 4,
             "tied": false,
-            "provision_id": "S06:s.15",
-            "score": 0.669385
+            "provision_id": "S03:s.21",
+            "score": 0.728029
           },
           {
             "position": 5,
             "rank": 5,
             "tied": false,
-            "provision_id": "S03:s.18",
-            "score": 0.650512
+            "provision_id": "S12:s.2",
+            "score": 0.663136
           }
         ],
         "metrics": {
-          "gold_count": 5,
+          "gold_count": 8,
           "hits_at_5": 4,
-          "recall_at_5": 0.8,
+          "recall_at_5": 0.5,
           "precision_at_5": 0.8,
           "trap_hits_at_5": []
         }
@@ -130,35 +134,35 @@
             "rank": 1,
             "tied": false,
             "provision_id": "S03:s.27",
-            "score": 5.720441
+            "score": 5.919763
           },
           {
             "position": 2,
             "rank": 2,
             "tied": false,
             "provision_id": "S03:s.57",
-            "score": 4.096134
+            "score": 4.379205
           },
           {
             "position": 3,
             "rank": 3,
             "tied": false,
             "provision_id": "S03:s.14",
-            "score": 2.955897
+            "score": 3.116009
           },
           {
             "position": 4,
             "rank": 4,
             "tied": false,
             "provision_id": "S03:s.20",
-            "score": 2.826089
+            "score": 2.977342
           },
           {
             "position": 5,
             "rank": 5,
             "tied": false,
             "provision_id": "S03:s.49",
-            "score": 2.77315
+            "score": 2.929162
           }
         ],
         "metrics": {
@@ -179,35 +183,35 @@
             "rank": 1,
             "tied": false,
             "provision_id": "S03:s.27",
-            "score": 0.934706
+            "score": 0.90389
           },
           {
             "position": 2,
             "rank": 2,
             "tied": false,
-            "provision_id": "S03:s.30",
-            "score": 0.513349
+            "provision_id": "S03:s.14",
+            "score": 0.493475
           },
           {
             "position": 3,
             "rank": 3,
             "tied": false,
-            "provision_id": "S03:s.6",
-            "score": 0.502284
+            "provision_id": "S03:s.42",
+            "score": 0.477127
           },
           {
             "position": 4,
             "rank": 4,
             "tied": false,
-            "provision_id": "S05:s.6(6)(c)",
-            "score": 0.47165
+            "provision_id": "S03:s.38",
+            "score": 0.436826
           },
           {
             "position": 5,
             "rank": 5,
             "tied": false,
-            "provision_id": "S03:s.10",
-            "score": 0.439318
+            "provision_id": "S03:s.41",
+            "score": 0.431334
           }
         ],
         "metrics": {
@@ -237,35 +241,35 @@
             "rank": 1,
             "tied": false,
             "provision_id": "S04:r.170",
-            "score": 5.346211
+            "score": 4.821243
           },
           {
             "position": 2,
             "rank": 2,
             "tied": false,
-            "provision_id": "S03:s.32",
-            "score": 3.554586
+            "provision_id": "S12:s.4",
+            "score": 3.942833
           },
           {
             "position": 3,
             "rank": 3,
             "tied": false,
-            "provision_id": "S03:s.22",
-            "score": 2.761706
+            "provision_id": "S03:s.32",
+            "score": 3.476717
           },
           {
             "position": 4,
             "rank": 4,
             "tied": false,
-            "provision_id": "S03:s.49",
-            "score": 2.545745
+            "provision_id": "S03:s.22",
+            "score": 2.945696
           },
           {
             "position": 5,
             "rank": 5,
             "tied": false,
             "provision_id": "S03:s.57",
-            "score": 2.405347
+            "score": 2.538508
           }
         ],
         "metrics": {
@@ -285,35 +289,35 @@
             "rank": 1,
             "tied": false,
             "provision_id": "S04:r.170",
-            "score": 0.842152
+            "score": 0.807237
           },
           {
             "position": 2,
             "rank": 2,
             "tied": false,
             "provision_id": "S03:s.22",
-            "score": 0.534623
+            "score": 0.599164
           },
           {
             "position": 3,
             "rank": 3,
             "tied": false,
             "provision_id": "S03:s.21",
-            "score": 0.341919
+            "score": 0.38017
           },
           {
             "position": 4,
             "rank": 4,
             "tied": false,
             "provision_id": "S03:s.23",
-            "score": 0.325369
+            "score": 0.368876
           },
           {
             "position": 5,
             "rank": 5,
             "tied": false,
             "provision_id": "S04:r.171",
-            "score": 0.322052
+            "score": 0.367575
           }
         ],
         "metrics": {
@@ -342,35 +346,35 @@
             "rank": 1,
             "tied": false,
             "provision_id": "S03:s.18",
-            "score": 27.401401
+            "score": 27.943024
           },
           {
             "position": 2,
             "rank": 2,
             "tied": false,
             "provision_id": "S03:s.5",
-            "score": 7.82786
+            "score": 8.031805
           },
           {
             "position": 3,
             "rank": 3,
             "tied": false,
             "provision_id": "S03:s.57",
-            "score": 5.465859
+            "score": 5.665839
           },
           {
             "position": 4,
             "rank": 4,
             "tied": false,
-            "provision_id": "S03:s.24",
-            "score": 5.413036
+            "provision_id": "S12:s.15",
+            "score": 5.533731
           },
           {
             "position": 5,
             "rank": 5,
             "tied": false,
             "provision_id": "S03:s.38",
-            "score": 5.237653
+            "score": 5.487629
           }
         ],
         "metrics": {
@@ -388,35 +392,35 @@
             "rank": 1,
             "tied": false,
             "provision_id": "S03:s.18",
-            "score": 0.689432
+            "score": 0.710137
           },
           {
             "position": 2,
             "rank": 2,
             "tied": false,
             "provision_id": "S03:s.5",
-            "score": 0.688468
+            "score": 0.680353
           },
           {
             "position": 3,
             "rank": 3,
             "tied": false,
             "provision_id": "S03:s.38",
-            "score": 0.61306
+            "score": 0.596116
           },
           {
             "position": 4,
             "rank": 4,
             "tied": false,
-            "provision_id": "S03:s.24",
-            "score": 0.569411
+            "provision_id": "S03:s.57",
+            "score": 0.573588
           },
           {
             "position": 5,
             "rank": 5,
             "tied": false,
-            "provision_id": "S03:s.20",
-            "score": 0.562419
+            "provision_id": "S03:s.6",
+            "score": 0.563617
           }
         ],
         "metrics": {
@@ -446,35 +450,35 @@
             "rank": 1,
             "tied": false,
             "provision_id": "S03:s.7",
-            "score": 7.622011
+            "score": 7.851206
           },
           {
             "position": 2,
             "rank": 2,
             "tied": false,
-            "provision_id": "S03:s.17",
-            "score": 7.12275
+            "provision_id": "S06:s.16",
+            "score": 7.081696
           },
           {
             "position": 3,
             "rank": 3,
             "tied": false,
-            "provision_id": "S06:s.16",
-            "score": 6.961016
+            "provision_id": "S03:s.17",
+            "score": 6.926362
           },
           {
             "position": 4,
             "rank": 4,
             "tied": false,
             "provision_id": "S03:s.38",
-            "score": 4.672215
+            "score": 4.737633
           },
           {
             "position": 5,
             "rank": 5,
             "tied": false,
             "provision_id": "S03:s.57",
-            "score": 4.167104
+            "score": 4.33761
           }
         ],
         "metrics": {
@@ -491,43 +495,43 @@
             "position": 1,
             "rank": 1,
             "tied": false,
-            "provision_id": "S06:s.15",
-            "score": 0.696853
+            "provision_id": "S12:s.15",
+            "score": 0.738759
           },
           {
             "position": 2,
             "rank": 2,
             "tied": false,
-            "provision_id": "S03:s.19",
-            "score": 0.65276
+            "provision_id": "S06:s.15",
+            "score": 0.700582
           },
           {
             "position": 3,
             "rank": 3,
             "tied": false,
-            "provision_id": "S03:s.17",
-            "score": 0.591765
+            "provision_id": "S12:s.2",
+            "score": 0.698224
           },
           {
             "position": 4,
             "rank": 4,
             "tied": false,
-            "provision_id": "S03:s.7",
-            "score": 0.555315
+            "provision_id": "S03:s.19",
+            "score": 0.693405
           },
           {
             "position": 5,
             "rank": 5,
             "tied": false,
             "provision_id": "S03:s.18",
-            "score": 0.549746
+            "score": 0.5842
           }
         ],
         "metrics": {
           "gold_count": 4,
-          "hits_at_5": 1,
-          "recall_at_5": 0.25,
-          "precision_at_5": 0.2,
+          "hits_at_5": 0,
+          "recall_at_5": 0.0,
+          "precision_at_5": 0.0,
           "trap_hits_at_5": []
         }
       }
@@ -553,42 +557,42 @@
             "rank": 1,
             "tied": false,
             "provision_id": "S03:s.4",
-            "score": 6.711589
+            "score": 7.034108
           },
           {
             "position": 2,
             "rank": 2,
             "tied": false,
             "provision_id": "S03:s.8",
-            "score": 6.425642
+            "score": 6.757289
           },
           {
             "position": 3,
             "rank": 3,
             "tied": false,
             "provision_id": "S04:r.1",
-            "score": 6.0111
+            "score": 6.405998
           },
           {
             "position": 4,
             "rank": 4,
             "tied": false,
-            "provision_id": "S03:s.18",
-            "score": 5.115459
+            "provision_id": "S03:s.7",
+            "score": 4.830253
           },
           {
             "position": 5,
             "rank": 5,
             "tied": false,
-            "provision_id": "S03:s.7",
-            "score": 4.632275
+            "provision_id": "S03:s.3",
+            "score": 4.741808
           }
         ],
         "metrics": {
           "gold_count": 7,
-          "hits_at_5": 2,
-          "recall_at_5": 0.2857,
-          "precision_at_5": 0.4,
+          "hits_at_5": 3,
+          "recall_at_5": 0.4286,
+          "precision_at_5": 0.6,
           "trap_hits_at_5": []
         }
       },
@@ -598,36 +602,36 @@
             "position": 1,
             "rank": 1,
             "tied": false,
-            "provision_id": "S03:s.4",
-            "score": 0.732767
+            "provision_id": "S04:r.1",
+            "score": 0.767781
           },
           {
             "position": 2,
             "rank": 2,
             "tied": false,
-            "provision_id": "S03:s.7",
-            "score": 0.655377
+            "provision_id": "S03:s.4",
+            "score": 0.674609
           },
           {
             "position": 3,
             "rank": 3,
             "tied": false,
-            "provision_id": "S04:r.1",
-            "score": 0.570534
+            "provision_id": "S03:s.7",
+            "score": 0.661376
           },
           {
             "position": 4,
             "rank": 4,
             "tied": false,
-            "provision_id": "S03:s.11",
-            "score": 0.525644
+            "provision_id": "S04:r.2",
+            "score": 0.630097
           },
           {
             "position": 5,
             "rank": 5,
             "tied": false,
             "provision_id": "S03:s.8",
-            "score": 0.509667
+            "score": 0.55443
           }
         ],
         "metrics": {
@@ -655,35 +659,35 @@
             "rank": 1,
             "tied": false,
             "provision_id": "S03:s.27",
-            "score": 13.988654
+            "score": 14.136156
           },
           {
             "position": 2,
             "rank": 2,
             "tied": false,
             "provision_id": "S04:r.155",
-            "score": 5.005502
+            "score": 4.582958
           },
           {
             "position": 3,
             "rank": 3,
             "tied": false,
-            "provision_id": "S03:s.18",
-            "score": 2.79638
+            "provision_id": "S12:s.3",
+            "score": 4.150835
           },
           {
             "position": 4,
             "rank": 4,
             "tied": false,
             "provision_id": "S03:s.57",
-            "score": 2.648773
+            "score": 2.818764
           },
           {
             "position": 5,
             "rank": 5,
             "tied": false,
-            "provision_id": "S04:r.171",
-            "score": 1.231565
+            "provision_id": "S03:s.18",
+            "score": 2.609814
           }
         ],
         "metrics": {
@@ -703,36 +707,36 @@
             "position": 1,
             "rank": 1,
             "tied": false,
-            "provision_id": "S03:s.27",
-            "score": 0.768572
+            "provision_id": "S04:r.155",
+            "score": 0.76951
           },
           {
             "position": 2,
             "rank": 2,
             "tied": false,
-            "provision_id": "S04:r.155",
-            "score": 0.674391
+            "provision_id": "S03:s.27",
+            "score": 0.689016
           },
           {
             "position": 3,
             "rank": 3,
             "tied": false,
-            "provision_id": "S03:s.6",
-            "score": 0.320223
+            "provision_id": "S12:s.3",
+            "score": 0.416358
           },
           {
             "position": 4,
             "rank": 4,
             "tied": false,
             "provision_id": "S03:s.10",
-            "score": 0.315856
+            "score": 0.255166
           },
           {
             "position": 5,
             "rank": 5,
             "tied": false,
-            "provision_id": "S04:r.2",
-            "score": 0.253453
+            "provision_id": "S03:s.41",
+            "score": 0.241319
           }
         ],
         "metrics": {

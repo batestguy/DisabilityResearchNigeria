@@ -10,6 +10,7 @@ Inputs (git-ignored raw downloads under data/raw/):
     - ncpwd_44_pdf.pdf              (S04: Accessibility Regulations 2023, S.I. No. 51)
     - constitution_fao_pdf.pdf      (S05: Constitution of Nigeria 1999, updated 2023)
     - cra_2003_plac_pdf.pdf         (S06: Child's Rights Act 2003, Cap C50 LFN 2004)
+    - ube_act_2004_pdf.pdf          (S12: Compulsory, Free Universal Basic Education Act, 2004)
     - au_adp_2018_pdf.pdf           (optional S10: African Disability Protocol 2018, if present)
 
 Outputs:
@@ -353,6 +354,83 @@ def extract_s06_cra(pdf_path: Path) -> list[dict]:
     return out
 
 
+def extract_s12_ube_act(pdf_path: Path) -> list[dict]:
+    pages = extract_pdf_pages(pdf_path)
+    joined = join_pages(pages).replace("\xa0", " ")
+    # Anchor past the Arrangement of Sections (starts on PDF p. 2 at commencement line)
+    anchor = re.search(r"\[26th May,\s*2004\]", joined, re.IGNORECASE)
+    if not anchor:
+        raise ValueError("Could not locate commencement marker [26th May, 2004] in UBE Act 2004 PDF")
+    body = joined[anchor.start():]
+    offset = anchor.start()
+
+    specs = [
+        (
+            "s. 1",
+            r"1\.\s+Federal Government intervention",
+            r"2\.\s+Right of a child",
+            "Federal Government intervention for uniform and qualitative basic education",
+        ),
+        (
+            "s. 2",
+            r"2\.\s+Right of a child",
+            r"3\.\s+Services in public primary",
+            "Right of a child to compulsory, free universal basic education, etc.",
+        ),
+        (
+            "s. 3",
+            r"3\.\s+Services in public primary",
+            r"4\.\s+Duty of a parent",
+            "Services in public primary and junior secondary schools are free of charge",
+        ),
+        (
+            "s. 4",
+            r"4\.\s+Duty of a parent",
+            r"5\.\s+Sections 2 and 3 not applicable",
+            "Duty of a parent to ensure the education of his child",
+        ),
+        (
+            "s. 6",
+            r"6\.\s+Magistrates['’]\s*Courts to have jurisdiction",
+            r"PART II",
+            "Magistrates’ Courts to have jurisdiction over certain offences",
+        ),
+        (
+            "s. 15",
+            r"15\.\s+Interpretation",
+            r"16\.\s+Citation",
+            "Interpretation",
+        ),
+    ]
+    out = []
+    for sec_num, sp, ep, heading in specs:
+        ms = re.search(sp, body, re.IGNORECASE)
+        if not ms:
+            raise ValueError(f"Could not find UBE Act {sec_num} start")
+        me = re.search(ep, body[ms.end():], re.IGNORECASE)
+        if not me:
+            raise ValueError(f"Could not find UBE Act {sec_num} end")
+        end_idx = ms.end() + me.start()
+        pg_s = page_of(joined, offset + ms.start())
+        pg_e = page_of(joined, offset + end_idx)
+        pg = pg_s if pg_s == pg_e else f"{pg_s}-{pg_e.replace('PDF p. ', '')}"
+        txt = strip_page_markers(body[ms.start():end_idx])
+        out.append(
+            {
+                "provision_id": f"S12:{sec_num.replace(' ', '')}",
+                "source_id": "S12",
+                "instrument": "Compulsory, Free Universal Basic Education Act, 2004",
+                "legal_status": "federal_statute",
+                "section_number": sec_num,
+                "heading": heading,
+                "text": txt,
+                "page_ref": pg,
+                "source_file": "data/raw/ube_act_2004_pdf.pdf",
+            }
+        )
+    return out
+
+
 def extract_optional_au_adp(pdf_path: Path) -> list[dict]:
     if not pdf_path.exists():
         return []
@@ -388,6 +466,7 @@ def main() -> None:
     records.extend(extract_s04_ncpwd_regulations(RAW_DIR / "ncpwd_44_pdf.pdf"))
     records.extend(extract_s05_constitution(RAW_DIR / "constitution_fao_pdf.pdf"))
     records.extend(extract_s06_cra(RAW_DIR / "cra_2003_plac_pdf.pdf"))
+    records.extend(extract_s12_ube_act(RAW_DIR / "ube_act_2004_pdf.pdf"))
     records.extend(extract_optional_au_adp(RAW_DIR / "au_adp_2018_pdf.pdf"))
 
     ids = [r["provision_id"] for r in records]

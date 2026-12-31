@@ -55,6 +55,7 @@ class TestExtractedProvisions(unittest.TestCase):
             "S04:r.1", "S04:r.2", "S04:r.155", "S04:r.168", "S04:r.169",
             "S05:s.6(6)(c)", "S05:s.12", "S05:s.18", "S05:s.42", "S05:s.46",
             "S06:s.10", "S06:s.15", "S06:s.16",
+            "S12:s.1", "S12:s.2", "S12:s.3", "S12:s.4", "S12:s.6", "S12:s.15",
         ]
         missing = [pid for pid in required if pid not in self.by_id]
         self.assertEqual(missing, [], f"Missing required provisions: {missing}")
@@ -76,6 +77,10 @@ class TestExtractedProvisions(unittest.TestCase):
             ("S06:s.15", "shall not apply to children with mental disabilities"),
             ("S01:Art.24(2)(c)", "Reasonable accommodation of the individual"),
             ("S01:Art.24(2)(e)", "Effective individualized support measures"),
+            ("S12:s.2", "free, compulsory and universal basic education"),
+            ("S12:s.3", "free of charge"),
+            ("S12:s.15", "whether disabled or not"),
+            ("S12:s.15", "disabled groups"),
         ]
         for pid, phrase in checks:
             self.assertIn(phrase.lower(), self.by_id[pid]["text"].lower(), f"{pid} missing phrase: {phrase}")

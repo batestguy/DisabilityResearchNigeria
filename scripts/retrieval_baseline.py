@@ -4,7 +4,7 @@ Run command (from repository root):
     python scripts/retrieval_baseline.py
 
 Inputs:
-    - data/processed/federal_provisions.jsonl (domestic corpus: S03-S06; excludes UN S01)
+    - data/processed/federal_provisions.jsonl (domestic corpus: S03-S06, S12; excludes UN S01)
 
 Outputs:
     - data/processed/retrieval_baseline_results.json
@@ -42,7 +42,7 @@ STOPWORDS = {
     "was", "were", "with", "within", "such", "this", "any", "all",
 }
 
-# Pre-declared queries mapped to preliminary single-reader gold sets (domestic corpus S03-S06).
+# Pre-declared queries mapped to preliminary single-reader gold sets (domestic corpus S03-S06, S12).
 # Q2 and Q3 have empty gold sets because NO operative reasonable-accommodation or exam-time
 # provision was found in S03-S06 in the single-reader draft (S03:s.57 holds a stray definition
 # fragment only, tracked explicitly as a false-positive trap).
@@ -51,7 +51,7 @@ QUERIES = [
         "id": "Q1",
         "label": "Art. 24(2)(a)-(b): non-exclusion & free access",
         "query": "free inclusive primary secondary education without discrimination or segregation",
-        "gold": ["S03:s.1", "S03:s.17", "S03:s.18", "S05:s.18", "S06:s.15"],
+        "gold": ["S03:s.1", "S03:s.17", "S03:s.18", "S05:s.18", "S06:s.15", "S12:s.2", "S12:s.3", "S12:s.15"],
         "traps": [],
     },
     {
@@ -110,7 +110,7 @@ def load_domestic_corpus(jsonl_path: Path = JSONL_PATH) -> list[dict]:
         if not line.strip():
             continue
         rec = json.loads(line)
-        if rec["source_id"] in {"S03", "S04", "S05", "S06"}:
+        if rec["source_id"] in {"S03", "S04", "S05", "S06", "S12"}:
             docs.append(rec)
     return docs
 
