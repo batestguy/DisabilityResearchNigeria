@@ -2,7 +2,7 @@
 
 **One guarantee or two? Reasonable accommodation and individual support in Nigerian education law**
 
-[Research brief](../research_brief.md) · [Coding guide](codebook.md) · [Evidence matrix](../Research/literature_matrix.md)
+[Research brief](../research_brief.md) · [Coding guide](codebook.md) · [Draft methods](methods_draft.md) · [Evidence matrix](../Research/literature_matrix.md)
 
 ## Proposed opening
 
