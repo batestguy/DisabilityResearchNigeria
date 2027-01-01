@@ -1,0 +1,172 @@
+﻿unit_id,layer,level,sector,reader_code,date,version,prior_exposure,jurisdiction,treaty_id,treaty_text,domestic_ids,quotation,element_findings,actor,trigger,action,exception,interpretation,coverage,contrary_text,completeness,rating,rationale,remedy,review_deadline,relief,unresolved
+A_primary,A,primary,public,,,,,,S01:Art.24(2)(a),"(a) 
+Persons with disabilities are not excluded from the general 
+education system on the basis of disability, and that children with disabilities 
+are not excluded from free and compulsory primary education, or from 
+secondary education, on the basis of disability;",,,,,,,,,,,,,,,,,
+A_primary,A,primary,public,,,,,,S01:Art.24(2)(b),"(b) 
+Persons with disabilities can access an inclusive, quality and free 
+primary education and secondary education on an equal basis with others in 
+the communities in which they live;",,,,,,,,,,,,,,,,,
+A_primary,A,primary,public,,,,,,S01:Art.24(2)(c),"(c) 
+Reasonable accommodation of the individual’s requirements is 
+provided;",,,,,,,,,,,,,,,,,
+A_primary,A,primary,public,,,,,,S01:Art.24(2)(d),"(d) 
+Persons with disabilities receive the support required, within the 
+general education system, to facilitate their effective education;",,,,,,,,,,,,,,,,,
+A_primary,A,primary,public,,,,,,S01:Art.24(2)(e),"(e) 
+Effective individualized support measures are provided in 
+environments that maximize academic and social development, consistent with 
+the goal of full inclusion.",,,,,,,,,,,,,,,,,
+A_junior_secondary,A,junior_secondary,public,,,,,,S01:Art.24(2)(a),"(a) 
+Persons with disabilities are not excluded from the general 
+education system on the basis of disability, and that children with disabilities 
+are not excluded from free and compulsory primary education, or from 
+secondary education, on the basis of disability;",,,,,,,,,,,,,,,,,
+A_junior_secondary,A,junior_secondary,public,,,,,,S01:Art.24(2)(b),"(b) 
+Persons with disabilities can access an inclusive, quality and free 
+primary education and secondary education on an equal basis with others in 
+the communities in which they live;",,,,,,,,,,,,,,,,,
+A_junior_secondary,A,junior_secondary,public,,,,,,S01:Art.24(2)(c),"(c) 
+Reasonable accommodation of the individual’s requirements is 
+provided;",,,,,,,,,,,,,,,,,
+A_junior_secondary,A,junior_secondary,public,,,,,,S01:Art.24(2)(d),"(d) 
+Persons with disabilities receive the support required, within the 
+general education system, to facilitate their effective education;",,,,,,,,,,,,,,,,,
+A_junior_secondary,A,junior_secondary,public,,,,,,S01:Art.24(2)(e),"(e) 
+Effective individualized support measures are provided in 
+environments that maximize academic and social development, consistent with 
+the goal of full inclusion.",,,,,,,,,,,,,,,,,
+A_senior_secondary,A,senior_secondary,public,,,,,,S01:Art.24(2)(a),"(a) 
+Persons with disabilities are not excluded from the general 
+education system on the basis of disability, and that children with disabilities 
+are not excluded from free and compulsory primary education, or from 
+secondary education, on the basis of disability;",,,,,,,,,,,,,,,,,
+A_senior_secondary,A,senior_secondary,public,,,,,,S01:Art.24(2)(b),"(b) 
+Persons with disabilities can access an inclusive, quality and free 
+primary education and secondary education on an equal basis with others in 
+the communities in which they live;",,,,,,,,,,,,,,,,,
+A_senior_secondary,A,senior_secondary,public,,,,,,S01:Art.24(2)(c),"(c) 
+Reasonable accommodation of the individual’s requirements is 
+provided;",,,,,,,,,,,,,,,,,
+A_senior_secondary,A,senior_secondary,public,,,,,,S01:Art.24(2)(d),"(d) 
+Persons with disabilities receive the support required, within the 
+general education system, to facilitate their effective education;",,,,,,,,,,,,,,,,,
+A_senior_secondary,A,senior_secondary,public,,,,,,S01:Art.24(2)(e),"(e) 
+Effective individualized support measures are provided in 
+environments that maximize academic and social development, consistent with 
+the goal of full inclusion.",,,,,,,,,,,,,,,,,
+B_primary,B,primary,public,,,,,,S01:Art.24(2)(a),"(a) 
+Persons with disabilities are not excluded from the general 
+education system on the basis of disability, and that children with disabilities 
+are not excluded from free and compulsory primary education, or from 
+secondary education, on the basis of disability;",,,,,,,,,,,,,,,,,
+B_primary,B,primary,public,,,,,,S01:Art.24(2)(b),"(b) 
+Persons with disabilities can access an inclusive, quality and free 
+primary education and secondary education on an equal basis with others in 
+the communities in which they live;",,,,,,,,,,,,,,,,,
+B_primary,B,primary,public,,,,,,S01:Art.24(2)(c),"(c) 
+Reasonable accommodation of the individual’s requirements is 
+provided;",,,,,,,,,,,,,,,,,
+B_primary,B,primary,public,,,,,,S01:Art.24(2)(d),"(d) 
+Persons with disabilities receive the support required, within the 
+general education system, to facilitate their effective education;",,,,,,,,,,,,,,,,,
+B_primary,B,primary,public,,,,,,S01:Art.24(2)(e),"(e) 
+Effective individualized support measures are provided in 
+environments that maximize academic and social development, consistent with 
+the goal of full inclusion.",,,,,,,,,,,,,,,,,
+B_junior_secondary,B,junior_secondary,public,,,,,,S01:Art.24(2)(a),"(a) 
+Persons with disabilities are not excluded from the general 
+education system on the basis of disability, and that children with disabilities 
+are not excluded from free and compulsory primary education, or from 
+secondary education, on the basis of disability;",,,,,,,,,,,,,,,,,
+B_junior_secondary,B,junior_secondary,public,,,,,,S01:Art.24(2)(b),"(b) 
+Persons with disabilities can access an inclusive, quality and free 
+primary education and secondary education on an equal basis with others in 
+the communities in which they live;",,,,,,,,,,,,,,,,,
+B_junior_secondary,B,junior_secondary,public,,,,,,S01:Art.24(2)(c),"(c) 
+Reasonable accommodation of the individual’s requirements is 
+provided;",,,,,,,,,,,,,,,,,
+B_junior_secondary,B,junior_secondary,public,,,,,,S01:Art.24(2)(d),"(d) 
+Persons with disabilities receive the support required, within the 
+general education system, to facilitate their effective education;",,,,,,,,,,,,,,,,,
+B_junior_secondary,B,junior_secondary,public,,,,,,S01:Art.24(2)(e),"(e) 
+Effective individualized support measures are provided in 
+environments that maximize academic and social development, consistent with 
+the goal of full inclusion.",,,,,,,,,,,,,,,,,
+B_senior_secondary,B,senior_secondary,public,,,,,,S01:Art.24(2)(a),"(a) 
+Persons with disabilities are not excluded from the general 
+education system on the basis of disability, and that children with disabilities 
+are not excluded from free and compulsory primary education, or from 
+secondary education, on the basis of disability;",,,,,,,,,,,,,,,,,
+B_senior_secondary,B,senior_secondary,public,,,,,,S01:Art.24(2)(b),"(b) 
+Persons with disabilities can access an inclusive, quality and free 
+primary education and secondary education on an equal basis with others in 
+the communities in which they live;",,,,,,,,,,,,,,,,,
+B_senior_secondary,B,senior_secondary,public,,,,,,S01:Art.24(2)(c),"(c) 
+Reasonable accommodation of the individual’s requirements is 
+provided;",,,,,,,,,,,,,,,,,
+B_senior_secondary,B,senior_secondary,public,,,,,,S01:Art.24(2)(d),"(d) 
+Persons with disabilities receive the support required, within the 
+general education system, to facilitate their effective education;",,,,,,,,,,,,,,,,,
+B_senior_secondary,B,senior_secondary,public,,,,,,S01:Art.24(2)(e),"(e) 
+Effective individualized support measures are provided in 
+environments that maximize academic and social development, consistent with 
+the goal of full inclusion.",,,,,,,,,,,,,,,,,
+B_without_S06_primary,B_without_S06,primary,public,,,,,,S01:Art.24(2)(a),"(a) 
+Persons with disabilities are not excluded from the general 
+education system on the basis of disability, and that children with disabilities 
+are not excluded from free and compulsory primary education, or from 
+secondary education, on the basis of disability;",,,,,,,,,,,,,,,,,
+B_without_S06_primary,B_without_S06,primary,public,,,,,,S01:Art.24(2)(b),"(b) 
+Persons with disabilities can access an inclusive, quality and free 
+primary education and secondary education on an equal basis with others in 
+the communities in which they live;",,,,,,,,,,,,,,,,,
+B_without_S06_primary,B_without_S06,primary,public,,,,,,S01:Art.24(2)(c),"(c) 
+Reasonable accommodation of the individual’s requirements is 
+provided;",,,,,,,,,,,,,,,,,
+B_without_S06_primary,B_without_S06,primary,public,,,,,,S01:Art.24(2)(d),"(d) 
+Persons with disabilities receive the support required, within the 
+general education system, to facilitate their effective education;",,,,,,,,,,,,,,,,,
+B_without_S06_primary,B_without_S06,primary,public,,,,,,S01:Art.24(2)(e),"(e) 
+Effective individualized support measures are provided in 
+environments that maximize academic and social development, consistent with 
+the goal of full inclusion.",,,,,,,,,,,,,,,,,
+B_without_S06_junior_secondary,B_without_S06,junior_secondary,public,,,,,,S01:Art.24(2)(a),"(a) 
+Persons with disabilities are not excluded from the general 
+education system on the basis of disability, and that children with disabilities 
+are not excluded from free and compulsory primary education, or from 
+secondary education, on the basis of disability;",,,,,,,,,,,,,,,,,
+B_without_S06_junior_secondary,B_without_S06,junior_secondary,public,,,,,,S01:Art.24(2)(b),"(b) 
+Persons with disabilities can access an inclusive, quality and free 
+primary education and secondary education on an equal basis with others in 
+the communities in which they live;",,,,,,,,,,,,,,,,,
+B_without_S06_junior_secondary,B_without_S06,junior_secondary,public,,,,,,S01:Art.24(2)(c),"(c) 
+Reasonable accommodation of the individual’s requirements is 
+provided;",,,,,,,,,,,,,,,,,
+B_without_S06_junior_secondary,B_without_S06,junior_secondary,public,,,,,,S01:Art.24(2)(d),"(d) 
+Persons with disabilities receive the support required, within the 
+general education system, to facilitate their effective education;",,,,,,,,,,,,,,,,,
+B_without_S06_junior_secondary,B_without_S06,junior_secondary,public,,,,,,S01:Art.24(2)(e),"(e) 
+Effective individualized support measures are provided in 
+environments that maximize academic and social development, consistent with 
+the goal of full inclusion.",,,,,,,,,,,,,,,,,
+B_without_S06_senior_secondary,B_without_S06,senior_secondary,public,,,,,,S01:Art.24(2)(a),"(a) 
+Persons with disabilities are not excluded from the general 
+education system on the basis of disability, and that children with disabilities 
+are not excluded from free and compulsory primary education, or from 
+secondary education, on the basis of disability;",,,,,,,,,,,,,,,,,
+B_without_S06_senior_secondary,B_without_S06,senior_secondary,public,,,,,,S01:Art.24(2)(b),"(b) 
+Persons with disabilities can access an inclusive, quality and free 
+primary education and secondary education on an equal basis with others in 
+the communities in which they live;",,,,,,,,,,,,,,,,,
+B_without_S06_senior_secondary,B_without_S06,senior_secondary,public,,,,,,S01:Art.24(2)(c),"(c) 
+Reasonable accommodation of the individual’s requirements is 
+provided;",,,,,,,,,,,,,,,,,
+B_without_S06_senior_secondary,B_without_S06,senior_secondary,public,,,,,,S01:Art.24(2)(d),"(d) 
+Persons with disabilities receive the support required, within the 
+general education system, to facilitate their effective education;",,,,,,,,,,,,,,,,,
+B_without_S06_senior_secondary,B_without_S06,senior_secondary,public,,,,,,S01:Art.24(2)(e),"(e) 
+Effective individualized support measures are provided in 
+environments that maximize academic and social development, consistent with 
+the goal of full inclusion.",,,,,,,,,,,,,,,,,

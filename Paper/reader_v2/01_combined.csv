@@ -1,0 +1,10 @@
+﻿unit_id,layer,level,sector,reader_code,date,version,prior_exposure,jurisdiction,integration,provisions,quotations,authority,progressive_condition,contribution,narrow_support,narrower_rating,narrower_reason,broader_rating,broader_reason,contrary_text,uncertainty
+A_primary,A,primary,public,,,,,,,,,,,,,,,,,,
+A_junior_secondary,A,junior_secondary,public,,,,,,,,,,,,,,,,,,
+A_senior_secondary,A,senior_secondary,public,,,,,,,,,,,,,,,,,,
+B_primary,B,primary,public,,,,,,,,,,,,,,,,,,
+B_junior_secondary,B,junior_secondary,public,,,,,,,,,,,,,,,,,,
+B_senior_secondary,B,senior_secondary,public,,,,,,,,,,,,,,,,,,
+B_without_S06_primary,B_without_S06,primary,public,,,,,,,,,,,,,,,,,,
+B_without_S06_junior_secondary,B_without_S06,junior_secondary,public,,,,,,,,,,,,,,,,,,
+B_without_S06_senior_secondary,B_without_S06,senior_secondary,public,,,,,,,,,,,,,,,,,,

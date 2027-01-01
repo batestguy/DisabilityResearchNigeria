@@ -1,17 +1,17 @@
-# Paper plan
+# What does a guarantee of support tell a pupil?
 
-**One guarantee or two? Reasonable accommodation and individual support in Nigerian education law**
+[Read the complete article](manuscript.md) · [Search coverage](coverage_v2.md) · [Current independent review packet](reader_v2/README.md) · [Source register](source_register.md)
+
+The revised manuscript supersedes the original single-reader interpretation. Keep [the pilot](pilot_comparison.md) and [original search results](retrieval_sensitivity.md) as dated evidence. The next assessment uses separate decisions for each duty, level and documentary comparison.
 
 [Research brief](../research_brief.md) · [Coding guide](codebook.md) · [Draft methods](methods_draft.md) · [Evidence matrix](../Research/literature_matrix.md)
 
-## Proposed opening
-
-A school may have trained staff and assistive devices, yet a pupil who needs an adjustment to an examination still faces a practical question. Who must decide the request, and what can the pupil do if the school refuses? A national measure that combines accommodation and individual support can leave that question unanswered. This study examines how much detail is lost when the two duties are combined.
+[Revised introduction](introduction_draft.md) · [Award paper walkthrough](../Research/award_paper_walkthrough.md) · [Search sensitivity](retrieval_sensitivity.md)
 
 ## Research questions
 
 1. Which elements of CRPD Article 24(2)(a)–(e) are reflected in Nigerian federal protections for primary and secondary education?
-2. Where does the combined classification used by [Waisath et al.](https://doi.org/10.1080/13603116.2022.2058623) conceal differences between duties under paragraphs (c) and (e)?
+2. When, if at all, does our federal approximation of the combined classification used by [Waisath et al.](https://doi.org/10.1080/13603116.2022.2058623) conceal differences between duties under paragraphs (c) and (e)?
 3. How many provisions identified by independent readers do keyword and meaning-based searches retrieve within the same reading budget?
 
 ## Work plan
@@ -32,3 +32,7 @@ If both duties receive the same classification, report agreement. If they diverg
 ## Writing order
 
 Start with the legal framework, corpus and methods. Then prepare three results tables covering treaty duties, combined versus separate ratings and retrieval errors. Close with implications for legal measurement, source limits and the distinction between written protections and implementation. Leave the abstract and conclusions until the results are reviewed.
+
+## Literature and theory update
+
+[Focused literature synthesis](../Research/evidence_synthesis.md) · [Screening decisions](../Research/screening_register.csv) · [Seven research questions and rival explanations](../Research/analytical_framework.md)

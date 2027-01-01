@@ -1,0 +1,43 @@
+query,query_text,method,baseline_top5,expanded_top5,newly_indexed_in_top5,baseline_top5_words,expanded_top5_words,expanded_tied_at_cutoff,expanded_positive_scores
+Q1,free inclusive primary secondary education without discrimination or segregation,BM25,S03:s.17 S03:s.18 S12:s.2 S12:s.3 S05:s.18,S03:s.17 S03:s.18 S12:s.2 S05:s.18 S12:s.3,,471,471,False,31
+Q1,free inclusive primary secondary education without discrimination or segregation,TF-IDF,S03:s.17 S12:s.3 S03:s.18 S05:s.18 S12:s.2,S03:s.17 S12:s.3 S03:s.18 S12:s.2 S05:s.18,,471,471,False,31
+Q1,free inclusive primary secondary education without discrimination or segregation,LSA-8,S12:s.15 S03:s.17 S12:s.2 S06:s.15 S12:s.1,S12:s.15 S12:s.2 S03:s.17 S06:s.15 S12:s.1,,1111,1111,False,86
+Q1,free inclusive primary secondary education without discrimination or segregation,LSA-16,S03:s.17 S12:s.2 S06:s.15 S05:s.18 S12:s.15,S03:s.17 S12:s.2 S06:s.15 S05:s.18 S12:s.15,,1101,1101,False,68
+Q1,free inclusive primary secondary education without discrimination or segregation,LSA-32,S03:s.17 S05:s.18 S12:s.15 S03:s.21 S12:s.2,S05:s.18 S12:s.15 S03:s.17 S12:s.2 S06:s.15,,834,1101,False,59
+Q1,free inclusive primary secondary education without discrimination or segregation,LSA-64,S03:s.17 S12:s.15 S12:s.2 S03:s.18 S12:s.3,S03:s.17 S05:s.18 S03:s.18 S12:s.15 S12:s.2,,887,874,False,55
+Q2,reasonable accommodation modification adjustment individual student requirements,BM25,S03:s.27 S03:s.57 S03:s.14 S03:s.20 S03:s.49,S03:s.27 S03:s.57 S03:s.14 S03:s.20 S03:s.49,,1117,1117,False,11
+Q2,reasonable accommodation modification adjustment individual student requirements,TF-IDF,S03:s.27 S03:s.57 S03:s.20 S03:s.14 S03:s.49,S03:s.27 S03:s.57 S03:s.20 S03:s.14 S03:s.49,,1117,1117,False,11
+Q2,reasonable accommodation modification adjustment individual student requirements,LSA-8,S03:s.21 S03:s.26 S03:s.11 S03:s.7 S03:s.4,S03:s.21 S03:s.26 S03:s.10 S03:s.11 S03:s.4,,381,328,False,86
+Q2,reasonable accommodation modification adjustment individual student requirements,LSA-16,S03:s.27 S03:s.29 S03:s.25 S04:r.2 S03:s.30,S03:s.27 S03:s.29 S03:s.25 S04:r.2 S03:s.30,,236,236,False,75
+Q2,reasonable accommodation modification adjustment individual student requirements,LSA-32,S03:s.27 S03:s.14 S03:s.42 S03:s.38 S03:s.41,S03:s.27 S03:s.25 S03:s.10 S03:s.14 S03:s.11,,644,384,False,67
+Q2,reasonable accommodation modification adjustment individual student requirements,LSA-64,S03:s.27 S03:s.57 S03:s.38 S03:s.20 S03:s.14,S03:s.27 S03:s.57 S03:s.38 S03:s.20 S03:s.14,,1326,1326,False,54
+Q3,extra examination time quiet room assessment adjustment disability student,BM25,S04:r.170 S12:s.4 S03:s.32 S03:s.22 S03:s.57,S04:r.170 S12:s.4 S03:s.32 S04:r.60 S03:s.22,S04:r.60,1130,543,False,26
+Q3,extra examination time quiet room assessment adjustment disability student,TF-IDF,S04:r.170 S03:s.22 S12:s.4 S03:s.23 S03:s.17,S04:r.170 S03:s.22 S12:s.4 S03:s.23 S03:s.17,,308,308,False,26
+Q3,extra examination time quiet room assessment adjustment disability student,LSA-8,S12:s.3 S05:s.12 S04:r.169 S04:r.170 S05:s.6(6)(c),S05:s.46 S04:r.14 S04:r.59 S04:r.15 S04:r.13,S04:r.14 S04:r.59 S04:r.15 S04:r.13,382,909,False,86
+Q3,extra examination time quiet room assessment adjustment disability student,LSA-16,S04:r.170 S03:s.22 S04:r.168 S12:s.4 S03:s.28,S04:r.170 S03:s.22 S12:s.4 S05:s.12 S04:r.168,,457,449,False,68
+Q3,extra examination time quiet room assessment adjustment disability student,LSA-32,S04:r.170 S03:s.22 S03:s.21 S03:s.23 S04:r.171,S04:r.170 S03:s.22 S04:r.168 S04:r.171 S03:s.28,,512,663,False,69
+Q3,extra examination time quiet room assessment adjustment disability student,LSA-64,S04:r.170 S03:s.22 S12:s.4 S04:r.171 S03:s.23,S04:r.170 S03:s.22 S04:r.171 S03:s.23 S03:s.17,,543,514,False,58
+Q4,trained teacher special facilities inclusive public school curriculum braille sign language,BM25,S03:s.18 S03:s.5 S03:s.57 S12:s.15 S03:s.38,S03:s.18 S03:s.5 S03:s.57 S12:s.15 S03:s.38,,1742,1742,False,40
+Q4,trained teacher special facilities inclusive public school curriculum braille sign language,TF-IDF,S03:s.18 S03:s.5 S12:s.15 S03:s.24 S03:s.57,S03:s.18 S03:s.5 S12:s.15 S03:s.24 S03:s.19,,1418,658,False,40
+Q4,trained teacher special facilities inclusive public school curriculum braille sign language,LSA-8,S03:s.24 S06:s.16 S03:s.15 S03:s.5 S03:s.18,S03:s.24 S06:s.16 S03:s.18 S03:s.5 S03:s.15,,327,327,False,85
+Q4,trained teacher special facilities inclusive public school curriculum braille sign language,LSA-16,S03:s.24 S03:s.20 S03:s.15 S03:s.5 S03:s.18,S03:s.24 S03:s.5 S03:s.15 S06:s.16 S03:s.20,,231,296,False,77
+Q4,trained teacher special facilities inclusive public school curriculum braille sign language,LSA-32,S03:s.18 S03:s.5 S03:s.38 S03:s.57 S03:s.6,S03:s.5 S03:s.18 S03:s.38 S03:s.24 S03:s.57,,1313,1279,False,73
+Q4,trained teacher special facilities inclusive public school curriculum braille sign language,LSA-64,S03:s.18 S03:s.38 S12:s.15 S03:s.57 S03:s.5,S03:s.18 S03:s.5 S12:s.15 S03:s.57 S12:s.3,,1742,1478,False,59
+Q5,individualized education plan personalized assistive device support measure student,BM25,S03:s.7 S06:s.16 S03:s.17 S03:s.38 S03:s.57,S03:s.7 S03:s.17 S06:s.16 S03:s.38 S03:s.57,,1431,1431,False,24
+Q5,individualized education plan personalized assistive device support measure student,TF-IDF,S03:s.7 S03:s.17 S03:s.19 S06:s.16 S04:r.155,S03:s.7 S03:s.17 S03:s.19 S04:r.155 S06:s.16,,340,340,False,24
+Q5,individualized education plan personalized assistive device support measure student,LSA-8,S12:s.1 S03:s.19 S12:s.4 S12:s.15 S05:s.18,S12:s.1 S03:s.19 S12:s.4 S12:s.15 S05:s.18,,732,732,False,85
+Q5,individualized education plan personalized assistive device support measure student,LSA-16,S03:s.19 S12:s.15 S05:s.18 S12:s.2 S06:s.15,S03:s.19 S12:s.1 S05:s.18 S12:s.15 S12:s.2,,1072,844,False,81
+Q5,individualized education plan personalized assistive device support measure student,LSA-32,S12:s.15 S06:s.15 S12:s.2 S03:s.19 S03:s.18,S03:s.19 S12:s.15 S12:s.2 S06:s.15 S03:s.18,,1083,1083,False,71
+Q5,individualized education plan personalized assistive device support measure student,LSA-64,S03:s.7 S03:s.17 S03:s.19 S06:s.15 S12:s.15,S03:s.7 S03:s.19 S03:s.17 S05:s.18 S06:s.15,,972,556,False,64
+Q6,wheelchair ramp accessible toilet physical barrier school building,BM25,S03:s.4 S03:s.8 S04:r.1 S03:s.7 S03:s.3,S04:r.59 S04:r.112 S04:r.13 S04:r.62 S03:s.8,S04:r.59 S04:r.112 S04:r.13 S04:r.62,487,845,False,30
+Q6,wheelchair ramp accessible toilet physical barrier school building,TF-IDF,S03:s.4 S03:s.7 S03:s.8 S12:s.15 S03:s.3,S04:r.60 S04:r.59 S04:r.13 S04:r.112 S04:r.12,S04:r.60 S04:r.59 S04:r.13 S04:r.112 S04:r.12,833,686,False,30
+Q6,wheelchair ramp accessible toilet physical barrier school building,LSA-8,S03:s.12 S03:s.28 S03:s.3 S03:s.26 S03:s.7,S04:r.59 S04:r.14 S04:r.61 S12:s.3 S04:r.15,S04:r.59 S04:r.14 S04:r.61 S04:r.15,488,631,False,83
+Q6,wheelchair ramp accessible toilet physical barrier school building,LSA-16,S03:s.15 S04:r.1 S03:s.7 S03:s.57 S03:s.11,S04:r.61 S04:r.15 S04:r.13 S04:r.14 S04:r.60,S04:r.61 S04:r.15 S04:r.13 S04:r.14 S04:r.60,1189,662,False,78
+Q6,wheelchair ramp accessible toilet physical barrier school building,LSA-32,S04:r.1 S03:s.4 S03:s.7 S04:r.2 S03:s.8,S04:r.13 S04:r.62 S04:r.59 S04:r.16 S04:r.112,S04:r.13 S04:r.62 S04:r.59 S04:r.16 S04:r.112,520,846,False,75
+Q6,wheelchair ramp accessible toilet physical barrier school building,LSA-64,S03:s.4 S03:s.7 S03:s.3 S03:s.57 S03:s.8,S04:r.59 S04:r.60 S04:r.62 S04:r.13 S04:r.112,S04:r.59 S04:r.60 S04:r.62 S04:r.13 S04:r.112,1121,866,False,62
+Q7,accommodation for students in schools,BM25,S03:s.27 S04:r.155 S12:s.3 S03:s.57 S03:s.18,S03:s.27 S04:r.155 S12:s.3 S03:s.57 S03:s.18,,1004,1004,False,8
+Q7,accommodation for students in schools,TF-IDF,S03:s.27 S04:r.155 S12:s.3 S03:s.57 S03:s.18,S03:s.27 S04:r.155 S12:s.3 S03:s.57 S03:s.18,,1004,1004,False,8
+Q7,accommodation for students in schools,LSA-8,S04:r.155 S12:s.4 S04:r.168 S04:r.170 S03:s.56,S04:r.155 S12:s.4 S12:s.1 S04:r.16 S12:s.2,S04:r.16,240,529,False,86
+Q7,accommodation for students in schools,LSA-16,S04:r.155 S12:s.3 S03:s.27 S04:r.2 S03:s.18,S04:r.155 S12:s.3 S03:s.27 S05:s.18 S12:s.1,,287,299,False,58
+Q7,accommodation for students in schools,LSA-32,S04:r.155 S03:s.27 S12:s.3 S03:s.10 S03:s.41,S04:r.155 S03:s.27 S12:s.3 S03:s.18 S03:s.10,,247,288,False,56
+Q7,accommodation for students in schools,LSA-64,S03:s.27 S04:r.155 S12:s.3 S03:s.57 S03:s.38,S03:s.27 S04:r.155 S12:s.3 S03:s.18 S03:s.57,,1270,1004,False,51

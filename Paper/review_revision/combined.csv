@@ -1,0 +1,7 @@
+﻿unit_id,layer,level,sector,reader_code,date,version,jurisdiction,prior_exposure,integration,provisions,quotations,authority,progressive_condition,compulsory_contribution,narrow_support,narrower_rating,narrower_reason,broader_rating,broader_reason,applicability_conflict,missing_evidence
+A_primary,A,primary,public,,,,,,,,,,,,,,,,,,
+A_junior_secondary,A,junior_secondary,public,,,,,,,,,,,,,,,,,,
+A_senior_secondary,A,senior_secondary,public,,,,,,,,,,,,,,,,,,
+B_primary,B,primary,public,,,,,,,,,,,,,,,,,,
+B_junior_secondary,B,junior_secondary,public,,,,,,,,,,,,,,,,,,
+B_senior_secondary,B,senior_secondary,public,,,,,,,,,,,,,,,,,,

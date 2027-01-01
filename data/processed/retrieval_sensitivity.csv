@@ -1,0 +1,43 @@
+query,method,gold_count,hits_at_5,recall_at_5,precision_at_5,trap_hits_at_5,tied_at_cutoff,positive_scores,top5
+Q1,BM25,8,5,0.625,1.0,[],False,29,S03:s.17 S03:s.18 S12:s.2 S12:s.3 S05:s.18
+Q1,TF-IDF,8,5,0.625,1.0,[],False,29,S03:s.17 S12:s.3 S03:s.18 S05:s.18 S12:s.2
+Q1,LSA-8,8,4,0.5,0.8,[],False,76,S12:s.15 S03:s.17 S12:s.2 S06:s.15 S12:s.1
+Q1,LSA-16,8,5,0.625,1.0,[],False,67,S03:s.17 S12:s.2 S06:s.15 S05:s.18 S12:s.15
+Q1,LSA-32,8,4,0.5,0.8,[],False,54,S03:s.17 S05:s.18 S12:s.15 S03:s.21 S12:s.2
+Q1,LSA-64,8,5,0.625,1.0,[],False,51,S03:s.17 S12:s.15 S12:s.2 S03:s.18 S12:s.3
+Q2,BM25,0,0,undefined,0.0,"['S03:s.27', 'S03:s.57']",False,11,S03:s.27 S03:s.57 S03:s.14 S03:s.20 S03:s.49
+Q2,TF-IDF,0,0,undefined,0.0,"['S03:s.27', 'S03:s.57']",False,11,S03:s.27 S03:s.57 S03:s.20 S03:s.14 S03:s.49
+Q2,LSA-8,0,0,undefined,0.0,[],False,76,S03:s.21 S03:s.26 S03:s.11 S03:s.7 S03:s.4
+Q2,LSA-16,0,0,undefined,0.0,['S03:s.27'],False,72,S03:s.27 S03:s.29 S03:s.25 S04:r.2 S03:s.30
+Q2,LSA-32,0,0,undefined,0.0,['S03:s.27'],False,59,S03:s.27 S03:s.14 S03:s.42 S03:s.38 S03:s.41
+Q2,LSA-64,0,0,undefined,0.0,"['S03:s.27', 'S03:s.57']",False,53,S03:s.27 S03:s.57 S03:s.38 S03:s.20 S03:s.14
+Q3,BM25,0,0,undefined,0.0,['S03:s.57'],False,24,S04:r.170 S12:s.4 S03:s.32 S03:s.22 S03:s.57
+Q3,TF-IDF,0,0,undefined,0.0,[],False,24,S04:r.170 S03:s.22 S12:s.4 S03:s.23 S03:s.17
+Q3,LSA-8,0,0,undefined,0.0,[],False,74,S12:s.3 S05:s.12 S04:r.169 S04:r.170 S05:s.6(6)(c)
+Q3,LSA-16,0,0,undefined,0.0,[],False,59,S04:r.170 S03:s.22 S04:r.168 S12:s.4 S03:s.28
+Q3,LSA-32,0,0,undefined,0.0,[],False,55,S04:r.170 S03:s.22 S03:s.21 S03:s.23 S04:r.171
+Q3,LSA-64,0,0,undefined,0.0,[],False,53,S04:r.170 S03:s.22 S12:s.4 S04:r.171 S03:s.23
+Q4,BM25,3,1,0.3333,0.2,[],False,37,S03:s.18 S03:s.5 S03:s.57 S12:s.15 S03:s.38
+Q4,TF-IDF,3,1,0.3333,0.2,[],False,37,S03:s.18 S03:s.5 S12:s.15 S03:s.24 S03:s.57
+Q4,LSA-8,3,1,0.3333,0.2,[],False,72,S03:s.24 S06:s.16 S03:s.15 S03:s.5 S03:s.18
+Q4,LSA-16,3,1,0.3333,0.2,[],False,68,S03:s.24 S03:s.20 S03:s.15 S03:s.5 S03:s.18
+Q4,LSA-32,3,1,0.3333,0.2,[],False,65,S03:s.18 S03:s.5 S03:s.38 S03:s.57 S03:s.6
+Q4,LSA-64,3,1,0.3333,0.2,[],False,57,S03:s.18 S03:s.38 S12:s.15 S03:s.57 S03:s.5
+Q5,BM25,4,3,0.75,0.6,[],False,19,S03:s.7 S06:s.16 S03:s.17 S03:s.38 S03:s.57
+Q5,TF-IDF,4,2,0.5,0.4,[],False,19,S03:s.7 S03:s.17 S03:s.19 S06:s.16 S04:r.155
+Q5,LSA-8,4,0,0.0,0.0,[],False,74,S12:s.1 S03:s.19 S12:s.4 S12:s.15 S05:s.18
+Q5,LSA-16,4,0,0.0,0.0,[],False,72,S03:s.19 S12:s.15 S05:s.18 S12:s.2 S06:s.15
+Q5,LSA-32,4,0,0.0,0.0,[],False,62,S12:s.15 S06:s.15 S12:s.2 S03:s.19 S03:s.18
+Q5,LSA-64,4,1,0.25,0.2,[],False,52,S03:s.7 S03:s.17 S03:s.19 S06:s.15 S12:s.15
+Q6,BM25,7,3,0.4286,0.6,[],False,22,S03:s.4 S03:s.8 S04:r.1 S03:s.7 S03:s.3
+Q6,TF-IDF,7,3,0.4286,0.6,[],False,22,S03:s.4 S03:s.7 S03:s.8 S12:s.15 S03:s.3
+Q6,LSA-8,7,1,0.1429,0.2,[],False,73,S03:s.12 S03:s.28 S03:s.3 S03:s.26 S03:s.7
+Q6,LSA-16,7,0,0.0,0.0,[],False,70,S03:s.15 S04:r.1 S03:s.7 S03:s.57 S03:s.11
+Q6,LSA-32,7,2,0.2857,0.4,[],False,59,S04:r.1 S03:s.4 S03:s.7 S04:r.2 S03:s.8
+Q6,LSA-64,7,3,0.4286,0.6,[],False,51,S03:s.4 S03:s.7 S03:s.3 S03:s.57 S03:s.8
+Q7,BM25,0,0,undefined,0.0,"['S03:s.27', 'S03:s.57']",False,8,S03:s.27 S04:r.155 S12:s.3 S03:s.57 S03:s.18
+Q7,TF-IDF,0,0,undefined,0.0,"['S03:s.27', 'S03:s.57']",False,8,S03:s.27 S04:r.155 S12:s.3 S03:s.57 S03:s.18
+Q7,LSA-8,0,0,undefined,0.0,[],False,71,S04:r.155 S12:s.4 S04:r.168 S04:r.170 S03:s.56
+Q7,LSA-16,0,0,undefined,0.0,['S03:s.27'],False,59,S04:r.155 S12:s.3 S03:s.27 S04:r.2 S03:s.18
+Q7,LSA-32,0,0,undefined,0.0,['S03:s.27'],False,49,S04:r.155 S03:s.27 S12:s.3 S03:s.10 S03:s.41
+Q7,LSA-64,0,0,undefined,0.0,"['S03:s.27', 'S03:s.57']",False,48,S03:s.27 S04:r.155 S12:s.3 S03:s.57 S03:s.38

@@ -1,5 +1,7 @@
 # Draft coding guide
 
+> Historical pilot material. Use the [current manuscript](manuscript.md) for revised interpretations and [version 2](reader_v2/README.md) for independent scoring.
+
 **Unit of assessment** — One treaty obligation for a defined group, level of schooling, jurisdiction and date. A separate evidence row links that assessment to each relevant domestic provision. Multiple provisions can support one judgment.
 
 ## What to record

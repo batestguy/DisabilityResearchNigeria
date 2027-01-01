@@ -62,3 +62,16 @@ All entries below came from web-search metadata/snippets only; **none** have bee
 **Finding as of `2026-12-30`:** Within the web searches executed above, **no published study was found** that (a) empirically reconstructs the Waisath et al. combined education indicator on Nigeria's enacted federal statutes, (b) systematically splits CRPD Article 24(2)(c) (*reasonable accommodation*) from Article 24(2)(e) (*individualized support measures*) across duty holder, trigger, exceptions, and remedy, and (c) benchmarks keyword versus meaning-based automated retrieval on the same provisions.
 
 **Important caveat — no priority claim established:** This check is **incomplete**. OpenAlex API queries failed due to a Windows incompatibility in the local skill helper, and paywalled law journals, print Nigerian legal periodicals, institutional repositories, dissertations, and reported Nigerian case law (e.g., NWLR, LPELR) were not searched. Re-run the three structured queries in OpenAlex (once fixed or on a compatible environment), Google Scholar, AJOL (full paginated browse), and institutional legal databases before making any originality claim in a manuscript.
+
+## Targeted follow-up, 1 January 2027
+
+Public web searches combined Nigerian inclusive education with visual impairment and student perspectives, disability legislation with section 15(7), and examination accommodation with Nigeria, WAEC and NECO. Follow-up terms included section 17, disability, education and judgments on NigeriaLII, LawCareNigeria and the National Industrial Court judgment site. No controlling judgment was verified in this pass. This is a search limitation. Formal NWLR, LPELR, AJOL, Scholar and OpenAlex coverage remains incomplete.
+
+- [Brydges and Mkandawire (2017)](https://eric.ed.gov/?id=EJ1130427), ERIC abstract EJ1130427. Interviews in Lagos in 2013. Used only for historical student perspectives.
+- [Oyeyemi (2025)](https://doi.org/10.29053/adry.v13i4.5529), African Disability Rights Yearbook 13, 71–97, [local source URL](https://www.adry.up.ac.za/images/adry/volume13_2025/Chapter_Oyeyemi_2025.pdf), especially section 5.1. Full PDF saved as oyeyemi_2025.pdf. Legal commentary, not controlling authority.
+- [Ewa (2014)](https://jep.actavia.cz/pdfs/jep/2014/02/08.pdf), Journal of Exceptional People, volume 2, number 5. Three-page review saved as ewa_review_2014.pdf. Locate Ajuwon’s original 2012 chapter before using its findings.
+- The ministry copy of the inclusive education policy and a fresh copy of Biermann’s paper timed out during local retrieval. Keep the existing policy copy qualified. S19–S23 are now downloaded. Filenames in order are waec_sc_2026.pdf, neco_internal_timetable_2026.pdf, un_gc6.pdf, un_gc7.pdf and un_gc2.pdf.
+
+## Literature and theory update
+
+[Focused literature synthesis](evidence_synthesis.md) · [Screening decisions](screening_register.csv) · [Seven research questions and rival explanations](analytical_framework.md)
